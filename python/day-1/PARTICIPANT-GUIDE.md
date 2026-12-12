@@ -179,4 +179,4 @@ git restore --staged --worktree -- .
 git clean -fd -- .
 ```
 
-The second command also deletes your trace log.
+The second command also deletes new files you created. Ignored files, such as the trace log, stay.

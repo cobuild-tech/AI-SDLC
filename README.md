@@ -20,7 +20,7 @@ Pick the language you read more easily, and stay on it for the whole program.
 | Day | Lab | JavaScript | Python |
 |---|---|---|---|
 | Dec 9 | Meet the agent: watch the loop, plan, build, trace | [`javascript/day-1/`](javascript/day-1/PARTICIPANT-GUIDE.md) | [`python/day-1/`](python/day-1/PARTICIPANT-GUIDE.md) |
-| Dec 16 | Build your toolkit | Coming soon | Coming soon |
+| Dec 16 | Build your toolkit: settings, memory, skills, a subagent, a hook and a plugin | [`javascript/day-2/`](javascript/day-2/PARTICIPANT-GUIDE.md) | [`python/day-2/`](python/day-2/PARTICIPANT-GUIDE.md) |
 | Dec 23 | Greenfield or brownfield | Coming soon | Coming soon |
 | Dec 30 | Red team and capstone | Coming soon | Coming soon |
 
@@ -37,4 +37,4 @@ Pick the language you read more easily, and stay on it for the whole program.
 3. In VS Code, open the day's folder for your path, for example `AI-SDLC/python/day-1`.
 4. Open its `PARTICIPANT-GUIDE.md` and follow it.
 
-Facilitators: see [`FACILITATOR-GUIDE-DAY-1.md`](FACILITATOR-GUIDE-DAY-1.md).
+Facilitators: see [`FACILITATOR-GUIDE-DAY-1.md`](FACILITATOR-GUIDE-DAY-1.md) and [`FACILITATOR-GUIDE-DAY-2.md`](FACILITATOR-GUIDE-DAY-2.md).

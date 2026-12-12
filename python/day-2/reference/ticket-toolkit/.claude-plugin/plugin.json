@@ -1,0 +1,8 @@
+{
+  "name": "ticket-toolkit",
+  "description": "Skills, a reviewer and a guard hook for the ticket service",
+  "version": "1.0.0",
+  "author": {
+    "name": "Workshop reference"
+  }
+}
